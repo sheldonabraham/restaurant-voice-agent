@@ -1,0 +1,8 @@
+# Local test databases and call logs
+data/*.db
+results/
+.env
+__pycache__/
+.venv/
+*.tar
+*-ORIGINAL.mp4
