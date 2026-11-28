@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bella's voice assistant (demo)</title>
+<style>
+  :root { --bg:#faf8f5; --ink:#1d1b18; --muted:#6b665e; --line:#e6e1d8; --brand:#7a2e1f; --brand-ink:#fff; --you:#eef3fb; --tool:#8a857c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 24px 8px; max-width:760px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  header p { margin:0; color:var(--muted); font-size:14px; }
+  main { max-width:760px; margin:0 auto; padding:8px 24px 160px; }
+  .msg { margin:12px 0; padding:12px 14px; border-radius:12px; line-height:1.45; max-width:85%; }
+  .agent { background:#fff; border:1px solid var(--line); }
+  .you { background:var(--you); margin-left:auto; }
+  .tools { font-size:12.5px; color:var(--tool); margin:4px 0 0 4px; font-family: ui-monospace, Consolas, monospace; }
+  .meta { font-size:12px; color:var(--muted); margin-top:6px; }
+  .handoff { border-left:4px solid var(--brand); }
+  footer { position:fixed; bottom:0; left:0; right:0; background:var(--bg); border-top:1px solid var(--line); padding:14px 24px; }
+  .bar { max-width:760px; margin:0 auto; display:flex; gap:10px; align-items:center; }
+  button { font:inherit; border:0; border-radius:999px; cursor:pointer; }
+  #talk { background:var(--brand); color:var(--brand-ink); padding:14px 22px; font-weight:600; min-width:170px; }
+  #talk.recording { background:#b3261e; }
+  #talk:disabled, #send:disabled { opacity:.5; cursor:default; }
+  #text { flex:1; padding:12px 14px; border:1px solid var(--line); border-radius:999px; font:inherit; background:#fff; }
+  #send, #restart { background:#fff; border:1px solid var(--line); padding:12px 16px; }
+  #voice { font:inherit; padding:11px 10px; border:1px solid var(--line); border-radius:999px; background:#fff; max-width:200px; }
+  .status { max-width:760px; margin:6px auto 0; font-size:12.5px; color:var(--muted); min-height:16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bella's phone assistant</h1>
+  <p>Demo of a voice AI agent that books tables and answers menu and allergen questions. Bella's is a fictional name; bookings here are test data.</p>
+</header>
+<main id="log"></main>
+<footer>
+  <div class="bar">
+    <button id="talk" disabled>Hold to talk</button>
+    <input id="text" placeholder="…or type here and press Enter" disabled>
+    <button id="send" disabled>Send</button>
+    <select id="voice" title="Voice"></select>
+    <button id="restart" title="Start a new call">New call</button>
+  </div>
+  <div class="status" id="status">Starting…</div>
+</footer>
+<script>
+const log = document.getElementById('log'), statusEl = document.getElementById('status');
+const talkBtn = document.getElementById('talk'), textIn = document.getElementById('text'), sendBtn = document.getElementById('send');
+let session = null, recorder = null, chunks = [], busy = false, player = null;
+const voiceSel = document.getElementById('voice');
+// Voices: Groq's English voice from the server, or an Italian browser voice reading English (Italian accent).
+// Microsoft Edge on Windows has natural Italian voices (e.g. "Diego", male).
+function loadVoices() {
+  const keep = voiceSel.value;
+  const it = (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(v => v.lang && v.lang.toLowerCase().startsWith('it'));
+  const male = /diego|giuseppe|cosimo|luca|benigno|calimero|gianni|lisandro|rinaldo|marcello/i;
+  it.sort((a, b) => (male.test(b.name) - male.test(a.name)) || (/natural|online/i.test(b.name) - /natural|online/i.test(a.name)));
+  voiceSel.innerHTML = '';
+  it.forEach(v => { const o = document.createElement('option'); o.value = 'it:' + v.name; o.textContent = 'Italian accent: ' + v.name.replace(/Microsoft |Online |\(Natural\)| - Italian \(Italy\)/g, '').trim(); voiceSel.appendChild(o); });
+  const g = document.createElement('option'); g.value = 'groq'; g.textContent = 'English voice (Groq)'; voiceSel.appendChild(g);
+  voiceSel.value = keep && [...voiceSel.options].some(o => o.value === keep) ? keep : voiceSel.options[0].value;
+}
+if (window.speechSynthesis) { speechSynthesis.onvoiceschanged = loadVoices; }
+loadVoices();
+const useBrowser = () => voiceSel.value.startsWith('it:');
+
+function add(cls, text, extra) {
+  const d = document.createElement('div'); d.className = 'msg ' + cls; d.textContent = text;
+  if (extra) d.appendChild(extra);
+  log.appendChild(d); window.scrollTo(0, document.body.scrollHeight); return d;
+}
+function play(b64, text) {
+  if (player) { player.pause(); }
+  window.speechSynthesis && speechSynthesis.cancel();
+  if (b64 && !useBrowser()) { player = new Audio('data:audio/wav;base64,' + b64); player.play().catch(()=>{}); }
+  else if (window.speechSynthesis) {
+    const u = new SpeechSynthesisUtterance(text);
+    const name = useBrowser() ? voiceSel.value.slice(3) : null;
+    const v = speechSynthesis.getVoices().find(x => x.name === name);
+    if (v) { u.voice = v; u.lang = v.lang; }
+    u.rate = 0.95; speechSynthesis.speak(u);
+  }
+}
+function setBusy(b, msg) {
+  busy = b; talkBtn.disabled = b; sendBtn.disabled = b; textIn.disabled = b; statusEl.textContent = msg || '';
+}
+function show(r) {
+  if (r.transcript) add('you', r.transcript);
+  const extra = document.createElement('div');
+  if (r.tools && r.tools.length) {
+    const t = document.createElement('div'); t.className = 'tools';
+    t.textContent = r.tools.map(x => (x.ok ? '✓ ' : '✗ ') + x.tool + '(' + JSON.stringify(x.args) + ')').join('\n');
+    t.style.whiteSpace = 'pre-wrap'; extra.appendChild(t);
+  }
+  if (r.timings && r.timings.total_s !== undefined) {
+    const m = document.createElement('div'); m.className = 'meta';
+    m.textContent = `speech→text ${r.timings.speech_to_text_s}s · agent ${r.timings.agent_s}s · text→speech ${r.timings.text_to_speech_s}s`;
+    extra.appendChild(m);
+  }
+  const d = add('agent' + (r.handed_off ? ' handoff' : ''), r.reply, extra);
+  play(r.audio_wav_b64, r.reply);
+}
+async function start() {
+  log.innerHTML = ''; setBusy(true, 'Connecting…');
+  try {
+    const r = await (await fetch('/api/start?tts=' + !useBrowser(), {method:'POST'})).json();
+    session = r.session_id; show(r); setBusy(false, 'Hold the button and speak, or type. Tip: open this page in Microsoft Edge for the Italian voice.');
+  } catch (e) { setBusy(true, 'Could not start. Is the server running and the key set?'); }
+}
+async function send(text) {
+  if (!text || busy) return;
+  setBusy(true, 'Thinking…');
+  try {
+    const res = await fetch('/api/text', {method:'POST', headers:{'Content-Type':'application/json'},
+                                          body: JSON.stringify({session_id: session, text, tts: !useBrowser()})});
+    if (!res.ok) throw new Error((await res.json()).detail);
+    show(await res.json()); setBusy(false, '');
+  } catch (e) { setBusy(false, 'Error: ' + e.message); }
+}
+async function startRec() {
+  if (busy || recorder) return;
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    if (player) player.pause();
+    chunks = []; recorder = new MediaRecorder(stream);
+    recorder.ondataavailable = e => chunks.push(e.data);
+    recorder.onstop = async () => {
+      stream.getTracks().forEach(t => t.stop());
+      const blob = new Blob(chunks, {type: recorder.mimeType || 'audio/webm'}); recorder = null;
+      talkBtn.classList.remove('recording'); talkBtn.textContent = 'Hold to talk';
+      setBusy(true, 'Listening and thinking…');
+      const fd = new FormData(); fd.append('session_id', session); fd.append('audio', blob, 'speech.webm'); fd.append('tts', String(!useBrowser()));
+      try {
+        const res = await fetch('/api/talk', {method:'POST', body: fd});
+        if (!res.ok) throw new Error((await res.json()).detail);
+        show(await res.json()); setBusy(false, '');
+      } catch (e) { setBusy(false, 'Error: ' + e.message); }
+    };
+    recorder.start(); talkBtn.classList.add('recording'); talkBtn.textContent = 'Listening… release to send';
+  } catch (e) { statusEl.textContent = 'Microphone not available: allow mic access, or type instead.'; }
+}
+function stopRec() { if (recorder && recorder.state === 'recording') recorder.stop(); }
+talkBtn.addEventListener('mousedown', startRec); talkBtn.addEventListener('mouseup', stopRec);
+talkBtn.addEventListener('mouseleave', stopRec);
+talkBtn.addEventListener('touchstart', e => { e.preventDefault(); startRec(); }); talkBtn.addEventListener('touchend', stopRec);
+sendBtn.onclick = () => { const t = textIn.value.trim(); textIn.value = ''; send(t); };
+textIn.addEventListener('keydown', e => { if (e.key === 'Enter') sendBtn.onclick(); });
+document.getElementById('restart').onclick = start;
+start();
+</script>
+</body>
+</html>

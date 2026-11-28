@@ -1,0 +1,118 @@
+id,name,celery,gluten,crustaceans,eggs,fish,lupin,milk,molluscs,mustard,tree_nuts,peanuts,sesame,soya,sulphites,notes,verified
+pane_olives,Pitted Black Marinated Olives,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,Marinated in vinegar and garlic oil.,yes
+pane_panino,Baked Panino,no,yes,no,no,no,no,no,no,no,no,no,no,no,yes,"Balsamic dip contains sulphites. Bread made with semolina and plain flour, no milk, butter or egg.",yes
+pane_bruschetta,Bruschetta,no,yes,no,no,no,no,no,no,no,no,no,no,no,no,,yes
+pane_bruschetta_parma,Bruschetta Di Parma,no,yes,no,no,no,no,no,no,yes,no,no,no,no,no,Rocket salad comes with the lemon vinaigrette (mustard).,yes
+pane_garlic,Garlic Pizza Bread,no,yes,no,no,no,no,no,no,no,no,no,no,no,no,No milk or butter in the bread.,yes
+pane_garlic_cheese_tomato,Garlic Pizza Bread With Cheese Or Tomato,no,yes,no,no,no,no,no,no,no,no,no,no,no,no,Cheese version contains milk. Tomato version contains celery (tomato sauce).,yes
+pane_garlic_rosemary,Garlic Pizza Bread With Rosemary & Onion,no,yes,no,no,no,no,no,no,no,no,no,no,no,no,No milk or butter in the bread.,yes
+st_minestrone,Minestrone,yes,unknown,no,no,no,no,no,no,no,no,no,no,no,no,Made with the tomato sauce (celery). Check whether it contains pasta.,yes
+st_caprese,Insalata Caprese,no,no,no,no,no,no,yes,no,unknown,no,no,no,no,no,Check the basil dressing.,yes
+st_coppa_gamberetti,Coppa Gamberetti,no,yes,yes,yes,no,no,no,no,unknown,no,no,no,no,no,Marie Rose sauce contains egg. Bread contains gluten.,yes
+st_caprino,Caprino,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,"Beetroot dressing, no mustard.",yes
+st_funghi_aglio,Funghi all'Aglio,no,yes,no,yes,no,no,unknown,no,yes,no,no,no,no,no,Egg is only in the garlic mayo dip: egg-free without the dip. Leaf salad has the lemon vinaigrette (mustard).,yes
+st_mozzarella_fritta,Mozzarella Fritta,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Napolitana (tomato) sauce contains celery. No egg in the coating.,yes
+st_pate,Pate di Fegato,no,yes,no,no,no,no,unknown,no,no,no,no,no,no,unknown,,yes
+st_calamari,Calamari Fritti,no,yes,no,no,no,no,no,yes,no,no,no,no,no,no,No egg in the coating.,yes
+st_bianchetti,Bianchetti,no,yes,no,yes,yes,no,no,no,no,no,no,no,no,no,Egg is only in the pink mayo dip: egg-free without the dip.,yes
+st_gamberoni,Gamberoni,yes,no,yes,no,no,no,no,no,no,no,no,no,no,no,Tomato sauce contains celery.,yes
+st_polpette_marinara,Polpette Marinara,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,"Meatballs contain breadcrumbs, no egg. Tomato sauce contains celery.",yes
+pz_margherita,Pizza Margherita,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_napolitana,Pizza Napolitana,yes,yes,no,no,yes,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_pepperoni,Pizza Pepperoni,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_carne_misti,Pizza Carne Misti,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_hawaiian,Pizza Hawaiian,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_prosciutto_funghi,Pizza Prosciutto e Funghi,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_tonno,Pizza Tonno,yes,yes,no,no,yes,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_pollo,Pizza Pollo,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_parma,Pizza Parma,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_capra,Pizza Formaggio Di Capra,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pz_vegetariano,Pizza Vegetariano,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free base available (+£2). Tomato sauce contains celery.,yes
+pa_bolognese,Spaghetti Bolognese,yes,yes,no,no,no,no,unknown,no,no,no,no,no,no,no,No wine in the ragu. Gluten-free penne available.,yes
+pa_carbonara,Spaghetti Carbonara,no,yes,no,no,no,no,yes,no,no,no,no,no,no,no,"Made with bechamel, no egg. Gluten-free penne available.",yes
+pa_pescatore,Spaghetti Pescatore,yes,yes,yes,no,no,no,no,yes,no,no,no,no,no,no,No wine. Tomato sauce contains celery. Gluten-free penne available.,yes
+pa_tortellini_verde,Tortellini Verde,no,yes,no,yes,no,no,yes,no,no,yes,no,no,no,no,Pesto contains cashew nuts. Tortellini filled with spinach and ricotta.,yes
+pa_tortellini_pomodoro,Tortellini Pomodoro,yes,yes,no,yes,no,no,yes,no,no,no,no,no,no,no,Tortellini filled with spinach and ricotta. Tomato sauce contains celery.,yes
+pa_tag_salmone,Tagliatelle Salmone,no,yes,no,yes,yes,no,yes,no,no,no,no,no,no,no,Egg pasta.,yes
+pa_tag_gamberoni,Tagliatelle Gamberoni,yes,yes,yes,yes,no,no,no,no,no,no,no,no,no,yes,Egg pasta. Can be made without wine.,yes
+pa_tag_funghi,Tagliatelle Funghi,no,yes,no,yes,no,no,yes,no,no,no,no,no,no,yes,Egg pasta. Can be made without wine.,yes
+pa_penne_pollo,Penne Pollo,no,yes,no,no,no,no,yes,no,no,no,no,no,no,yes,Can be made without wine. Gluten-free penne available.,yes
+pa_penne_giardiniera,Penne Giardiniera,yes,yes,no,no,no,no,unknown,no,no,yes,no,no,no,no,Pesto contains cashew nuts. Gluten-free penne available.,yes
+pa_gnocchi_bolognese,Gnocchi Bolognese,yes,yes,no,no,no,no,unknown,no,no,no,no,no,no,no,"Potato gnocchi with wheat flour, no egg. No wine in the ragu.",yes
+pa_lasagna,Lasagna Classica,yes,yes,no,yes,no,no,yes,no,no,no,no,no,no,no,Egg pasta sheets.,yes
+pa_cannelloni,Cannelloni,yes,yes,no,yes,no,no,yes,no,no,no,no,no,no,no,Made from lasagna (egg) sheets.,yes
+pa_tag_granchio,Tagliatelle Granchio e Gamberetti,yes,yes,yes,yes,no,no,no,no,no,no,no,no,no,no,Egg pasta.,yes
+pa_risotto_pollo,Risotto Pollo e Piselli,no,no,no,no,no,no,unknown,no,no,no,no,no,no,yes,Gluten-free. Can be made without wine.,yes
+pa_risotto_verde,Risotto Verde,no,no,no,no,no,no,yes,no,no,yes,no,no,no,yes,Gluten-free. Pesto contains cashew nuts. Can be made without wine.,yes
+in_pollo,Insalata di Pollo,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,Lemon vinaigrette contains mustard.,yes
+in_caprino,Insalata di Caprino,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,"Beetroot dressing, no mustard.",yes
+in_tonno,Insalata di Tonno,no,no,no,yes,yes,no,no,no,no,no,no,no,no,no,Mayonnaise dressing contains egg.,yes
+se_salmone,Salmone,yes,no,yes,no,yes,no,no,no,no,no,no,no,no,no,Gluten-free. Tomato sauce contains celery.,yes
+se_maiale,Maiale Marsala,yes,no,no,no,no,no,unknown,no,no,no,no,no,no,yes,Gluten-free. Can be made without wine.,yes
+se_agnello,Agnello,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,Gluten-free. No wine. Tomato sauce contains celery.,yes
+se_valdostana,Pollo Valdostana,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free.,yes
+se_milanese,Pollo Milanese,yes,yes,no,no,no,no,no,no,no,no,no,no,no,no,Breadcrumb coating (no egg). Spaghetti in tomato sauce.,yes
+se_polpette,Polpette,yes,yes,no,no,no,no,yes,no,unknown,no,no,no,no,no,"Meatballs contain breadcrumbs, no egg.",yes
+se_pollo_crema,Pollo Alla Crema,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,Gluten-free. No wine.,yes
+sd_misti,Misti,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,Lemon vinaigrette contains mustard.,yes
+sd_fries,Patate Fritte,no,no,no,no,no,no,no,no,no,no,no,no,no,no,Gluten-free.,yes
+sd_rucola,Rucola,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,Lemon vinaigrette contains mustard.,yes
+sd_pomodori,Pomodori,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,Lemon vinaigrette contains mustard.,yes
+de_profiteroles,Profiteroles Scuro,unknown,yes,unknown,yes,unknown,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+de_tiramisu,Tiramisu,no,yes,no,yes,no,no,yes,no,no,yes,no,no,unknown,unknown,"Contains alcohol (Baileys, amaretto). Amaretto treated as nuts.",yes
+de_lemon_meringue,Lemon Meringue,unknown,yes,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Shortcrust usually contains butter,no
+de_gelato,Gelato,unknown,unknown,unknown,unknown,unknown,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+de_panna_cotta,Panna Cotta,unknown,unknown,unknown,unknown,unknown,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+de_tartufo_limoncello,Tartufo Di Limoncello,unknown,unknown,unknown,yes,unknown,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Contains alcohol,no
+de_tartufo_cioccolato,Tartufo Di Cioccolato,unknown,unknown,unknown,unknown,unknown,unknown,yes,unknown,unknown,yes,unknown,unknown,unknown,unknown,Hazelnut,no
+de_sorbetto,Sorbetto Di Limone,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+de_affogato,Affogato,no,yes,no,unknown,no,no,yes,no,no,yes,no,no,unknown,no,Gluten comes from the amaretti biscuit: gluten-free without it. Amaretto liqueur treated as nuts.,yes
+de_cheesecake,Honeycomb Cheesecake,unknown,yes,unknown,unknown,unknown,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_espresso,Espresso,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_double_espresso,Double Espresso,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_english_tea,English Tea,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_herbal_tea,Herbal Tea,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_americano,Americano,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_cappuccino,Cappuccino,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_white_coffee,White Coffee,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_latte,Latte,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_floater_coffee,Floater Coffee,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_floater_liqueur_coffee,Floater Liqueur Coffee,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_pinot_grigio_bottle,Pinot Grigio (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_verdicchio_docg_bottle,Verdicchio DOCG (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_sauvignon_bottle,Sauvignon (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_gavi_di_gavi_bottle,Gavi di Gavi (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_montepulciano_bottle,Montepulciano (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_primitivo_bottle,Primitivo (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_chianti_bottle,Chianti (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_valpolicella_doc_bottle,Valpolicella DOC (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_merlot_bottle,Merlot (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_zinfandel_bottle,Zinfandel (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_pinot_grigio_blush_bottle,Pinot Grigio Blush (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_prosecco_glass,Prosecco (glass),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_prosecco_bottle,Prosecco (bottle),unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_bellini,Bellini,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_aperol_spritz,Aperol Spritz,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_negroni,Negroni,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_negroni_sbagliato,Negroni Sbagliato,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_limoncello_spritz,Limoncello Spritz,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_white_wine_spritzer,White Wine Spritzer,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_pinot_grigio_spritzer,Pinot Grigio Spritzer,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_moretti_draught_schooner,Moretti draught schooner,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_alcohol_free_beer,Alcohol-free beer,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_cider,Cider,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_fruit_cider,Fruit cider,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,yes,,no
+dr_john_smiths,John Smiths,unknown,yes,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_limonata,Limonata,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_aranciata,Aranciata,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_pomegranate_orange,Pomegranate & Orange,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_soda_water,Soda Water,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_still_mineral_water_50cl,Still mineral water 50cl,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_sparkling_water_50cl,Sparkling water 50cl,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_tonic_water,Tonic Water,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_lemonade,Lemonade,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_coca_cola,Coca Cola,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_coca_cola_zero,Coca Cola Zero,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_orange_juice,Orange Juice,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_apple_juice,Apple Juice,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no
+dr_peach_nectar,Peach nectar,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,,no

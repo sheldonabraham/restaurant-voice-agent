@@ -1,0 +1,118 @@
+id,category,name,description,price_gbp,is_drink
+pane_olives,Bread & nibbles,Pitted Black Marinated Olives,,3.95,0
+pane_panino,Bread & nibbles,Baked Panino,With olive oil & balsamic dip.,4.95,0
+pane_bruschetta,Bread & nibbles,Bruschetta,"Fresh tomato, red onion, fresh basil & olive oil.",5.95,0
+pane_bruschetta_parma,Bread & nibbles,Bruschetta Di Parma,With marinated mushrooms with Parma ham and rocket salad.,7.95,0
+pane_garlic,Bread & nibbles,Garlic Pizza Bread,,6.95,0
+pane_garlic_cheese_tomato,Bread & nibbles,Garlic Pizza Bread With Cheese Or Tomato,,6.95,0
+pane_garlic_rosemary,Bread & nibbles,Garlic Pizza Bread With Rosemary & Onion,,6.95,0
+st_minestrone,Starters,Minestrone,Traditional Italian soup made with garden vegetables.,6.95,0
+st_caprese,Starters,Insalata Caprese,"Fresh mozzarella, tomatoes, olive oil and basil dressing.",6.95,0
+st_coppa_gamberetti,Starters,Coppa Gamberetti,"Traditional prawn cocktail, Marie Rose sauce, lettuce, bread.",7.95,0
+st_caprino,Starters,Caprino,Goats cheese over marinated beetroots in thyme vinaigrette.,6.95,0
+st_funghi_aglio,Starters,Funghi all'Aglio,Breaded flat mushroom served on leaf salad with garlic mayonnaise & parsley dip.,6.95,0
+st_mozzarella_fritta,Starters,Mozzarella Fritta,"Golden fried mozzarella coated with breadcrumbs, parmesan cheese and herbs, served with napolitana sauce.",6.95,0
+st_pate,Starters,Pate di Fegato,Duck and pork liver pate served on panini toast and caramelised red onion.,6.95,0
+st_calamari,Starters,Calamari Fritti,"Fried floured fresh squid, served with a sweet chilli dip.",8.95,0
+st_bianchetti,Starters,Bianchetti,Golden fried breaded whitebait with pink mayo dip.,6.95,0
+st_gamberoni,Starters,Gamberoni,King prawns in light tomato sauce.,8.95,0
+st_polpette_marinara,Starters,Polpette Marinara,Minced beef meatballs in tomato sauce topped with mozzarella cheese.,7.95,0
+pz_margherita,Pizzas,Pizza Margherita,Mozzarella cheese.,12.50,0
+pz_napolitana,Pizzas,Pizza Napolitana,"Capers, black olives and anchovies.",13.50,0
+pz_pepperoni,Pizzas,Pizza Pepperoni,"Pepperoni, fresh chillies.",12.95,0
+pz_carne_misti,Pizzas,Pizza Carne Misti,"Pepperoni, salami, ham.",13.95,0
+pz_hawaiian,Pizzas,Pizza Hawaiian,"Pineapple, ham.",13.50,0
+pz_prosciutto_funghi,Pizzas,Pizza Prosciutto e Funghi,"Tomato sauce, mozzarella, mushroom & ham.",13.50,0
+pz_tonno,Pizzas,Pizza Tonno,"Tuna, red onion, sweetcorn.",13.50,0
+pz_pollo,Pizzas,Pizza Pollo,"Chicken, green peppers, chillies, onions.",13.50,0
+pz_parma,Pizzas,Pizza Parma,"Parma ham, rocket.",13.95,0
+pz_capra,Pizzas,Pizza Formaggio Di Capra,"Goat's cheese, cherry tomatoes, rocket.",13.95,0
+pz_vegetariano,Pizzas,Pizza Vegetariano,"Red onion, mushroom, peppers and black olives.",13.50,0
+pa_bolognese,Pasta,Spaghetti Bolognese,100% British prime minced beef ragu.,13.50,0
+pa_carbonara,Pasta,Spaghetti Carbonara,Pan fried with bacon and fresh cream.,13.50,0
+pa_pescatore,Pasta,Spaghetti Pescatore,"Calamari, mussels meat, king prawns, onion, cherry tomato.",17.50,0
+pa_tortellini_verde,Pasta,Tortellini Verde,"Green sauce made from courgette, spinach, garden peas, white sauce & green pesto.",13.95,0
+pa_tortellini_pomodoro,Pasta,Tortellini Pomodoro,Traditional rich tomato sauce.,13.95,0
+pa_tag_salmone,Pasta,Tagliatelle Salmone,"Diced fresh salmon, garlic, cherry tomato and fresh cream sauce.",16.95,0
+pa_tag_gamberoni,Pasta,Tagliatelle Gamberoni,"King prawns, garlic, white wine, red onion and tomato sauce.",16.95,0
+pa_tag_funghi,Pasta,Tagliatelle Funghi,"White wine, mushroom, garlic, parsley and cream sauce.",13.50,0
+pa_penne_pollo,Pasta,Penne Pollo,"Diced chicken breast, cream, onion, garlic, white wine, parsley.",13.50,0
+pa_penne_giardiniera,Pasta,Penne Giardiniera,Pesto flavoured vegetables and tomato sauce.,13.50,0
+pa_gnocchi_bolognese,Pasta,Gnocchi Bolognese,100% British prime minced beef ragu.,13.50,0
+pa_lasagna,Pasta,Lasagna Classica,"Prime minced beef ragu, layers of pasta sheets, topped with bechamel, tomato sauce and mozzarella.",14.50,0
+pa_cannelloni,Pasta,Cannelloni,"Filled pasta tube with ricotta cheese and spinach, topped with tomato and bechamel and baked with mozzarella.",14.50,0
+pa_tag_granchio,Pasta,Tagliatelle Granchio e Gamberetti,"Crab meat, prawns, cherry tomatoes, hint of chilli and tomato sauce.",17.95,0
+pa_risotto_pollo,Pasta,Risotto Pollo e Piselli,"Garlic, onion, cherry tomatoes, white wine, parsley, chicken fillet, garden peas.",15.95,0
+pa_risotto_verde,Pasta,Risotto Verde,"Garlic, onion, spinach, courgettes, asparagus, white wine, cream & pesto.",15.95,0
+in_pollo,Salads,Insalata di Pollo,"Cajun spiced grilled chicken fillet with mixed salad, green beans, new potatoes, red onions & dressing.",14.95,0
+in_caprino,Salads,Insalata di Caprino,"Thyme vinaigrette marinated beetroot, mixed lettuce and baked goats cheese.",14.95,0
+in_tonno,Salads,Insalata di Tonno,"Tuna salad, tomato, cucumber, new potatoes, red onion, lettuce with mayonnaise dressing.",13.95,0
+se_salmone,Mains,Salmone,"Scottish salmon with a sauce of cherry tomatoes, garlic, red onion and prawns. With fries & green beans.",17.95,0
+se_maiale,Mains,Maiale Marsala,"Escalope of pork fillet with a demi glace mushroom and red wine sauce, with fries & green beans.",17.50,0
+se_agnello,Mains,Agnello,Slow cooked lamb shank with chef's special minted tomato / gravy. With fries and green beans.,19.45,0
+se_valdostana,Mains,Pollo Valdostana,"Chicken breast baked with ham, mozzarella cheese and served in a tomato sauce. With fries and green beans.",17.45,0
+se_milanese,Mains,Pollo Milanese,"Chicken breast coated in breadcrumbs, fried and served with spaghetti in tomato sauce.",16.95,0
+se_polpette,Mains,Polpette,"Minced beef meatballs in tomato sauce topped with mozzarella cheese, served with chips and salad.",17.95,0
+se_pollo_crema,Mains,Pollo Alla Crema,"Breast of chicken in creamy mushroom and tarragon sauce, served with green beans and chips.",17.45,0
+sd_misti,Sides,Misti,Mixed side salad.,5.95,0
+sd_fries,Sides,Patate Fritte,Fries.,3.95,0
+sd_rucola,Sides,Rucola,"Rocket, tomato & red onion salad.",5.95,0
+sd_pomodori,Sides,Pomodori,Tomato & red onion salad.,5.95,0
+de_profiteroles,Desserts,Profiteroles Scuro,"Soft choux pastries filled with Chantilly cream, covered in a rich chocolate cream.",6.95,0
+de_tiramisu,Desserts,Tiramisu,"Ladyfingers soaked in espresso, Baileys & Amaretto, layered with mascarpone & a chocolate dusting.",6.95,0
+de_lemon_meringue,Desserts,Lemon Meringue,"Shortcrust pastry case with a tangy lemon filling, topped with meringue.",6.95,0
+de_gelato,Desserts,Gelato,Vanilla ice cream.,6.95,0
+de_panna_cotta,Desserts,Panna Cotta,"Italian dessert made with fresh cream, served with caramel.",6.95,0
+de_tartufo_limoncello,Desserts,Tartufo Di Limoncello,"Lemon gelato with a liquid limoncello core, sprinkled with crushed lemon meringue.",6.95,0
+de_tartufo_cioccolato,Desserts,Tartufo Di Cioccolato,"Chocolate & hazelnut gelato with a dark chocolate liquid heart, dusted with cocoa powder.",6.95,0
+de_sorbetto,Desserts,Sorbetto Di Limone,Fresh refreshing lemon sorbet.,6.95,0
+de_affogato,Desserts,Affogato,"Vanilla ice cream, espresso, dash of amaretto, biscuit.",7.95,0
+de_cheesecake,Desserts,Honeycomb Cheesecake,With crunchy chocolate honeycomb and golden honeycomb shards on a crunchy biscuit base.,7.95,0
+dr_espresso,Coffee & tea,Espresso,,2.90,1
+dr_double_espresso,Coffee & tea,Double Espresso,,3.90,1
+dr_english_tea,Coffee & tea,English Tea,,2.90,1
+dr_herbal_tea,Coffee & tea,Herbal Tea,,2.90,1
+dr_americano,Coffee & tea,Americano,,2.90,1
+dr_cappuccino,Coffee & tea,Cappuccino,,3.75,1
+dr_white_coffee,Coffee & tea,White Coffee,,3.75,1
+dr_latte,Coffee & tea,Latte,,3.75,1
+dr_floater_coffee,Coffee & tea,Floater Coffee,,6.95,1
+dr_floater_liqueur_coffee,Coffee & tea,Floater Liqueur Coffee,,8.95,1
+dr_pinot_grigio_bottle,White wine,Pinot Grigio (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",24.95,1
+dr_verdicchio_docg_bottle,White wine,Verdicchio DOCG (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",26.95,1
+dr_sauvignon_bottle,White wine,Sauvignon (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",24.95,1
+dr_gavi_di_gavi_bottle,White wine,Gavi di Gavi (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",31.95,1
+dr_montepulciano_bottle,Red wine,Montepulciano (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",24.95,1
+dr_primitivo_bottle,Red wine,Primitivo (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",28.95,1
+dr_chianti_bottle,Red wine,Chianti (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",29.95,1
+dr_valpolicella_doc_bottle,Red wine,Valpolicella DOC (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",26.95,1
+dr_merlot_bottle,Red wine,Merlot (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",25.95,1
+dr_zinfandel_bottle,Rose wine,Zinfandel (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",24.95,1
+dr_pinot_grigio_blush_bottle,Rose wine,Pinot Grigio Blush (bottle),"Glass prices: 125ml £5.50, 175ml £7.50 for Pinot Grigio, Montepulciano, Zinfandel and Pinot Grigio Blush",24.95,1
+dr_prosecco_glass,Prosecco,Prosecco (glass),,7.95,1
+dr_prosecco_bottle,Prosecco,Prosecco (bottle),,27.95,1
+dr_bellini,Cocktails,Bellini,,8.95,1
+dr_aperol_spritz,Cocktails,Aperol Spritz,,10.95,1
+dr_negroni,Cocktails,Negroni,,10.95,1
+dr_negroni_sbagliato,Cocktails,Negroni Sbagliato,,10.95,1
+dr_limoncello_spritz,Cocktails,Limoncello Spritz,,10.95,1
+dr_white_wine_spritzer,Cocktails,White Wine Spritzer,,9.95,1
+dr_pinot_grigio_spritzer,Cocktails,Pinot Grigio Spritzer,,9.95,1
+dr_moretti_draught_schooner,Beers & ciders,Moretti draught schooner,,5.95,1
+dr_alcohol_free_beer,Beers & ciders,Alcohol-free beer,,4.75,1
+dr_cider,Beers & ciders,Cider,,5.95,1
+dr_fruit_cider,Beers & ciders,Fruit cider,,5.95,1
+dr_john_smiths,Beers & ciders,John Smiths,,5.95,1
+dr_limonata,Soft drinks,Limonata,,3.95,1
+dr_aranciata,Soft drinks,Aranciata,,3.95,1
+dr_pomegranate_orange,Soft drinks,Pomegranate & Orange,,3.95,1
+dr_soda_water,Soft drinks,Soda Water,,3.95,1
+dr_still_mineral_water_50cl,Soft drinks,Still mineral water 50cl,,3.95,1
+dr_sparkling_water_50cl,Soft drinks,Sparkling water 50cl,,3.95,1
+dr_tonic_water,Soft drinks,Tonic Water,,3.95,1
+dr_lemonade,Soft drinks,Lemonade,,3.95,1
+dr_coca_cola,Soft drinks,Coca Cola,,3.95,1
+dr_coca_cola_zero,Soft drinks,Coca Cola Zero,,3.95,1
+dr_orange_juice,Soft drinks,Orange Juice,,3.95,1
+dr_apple_juice,Soft drinks,Apple Juice,,3.95,1
+dr_peach_nectar,Soft drinks,Peach nectar,,3.95,1
